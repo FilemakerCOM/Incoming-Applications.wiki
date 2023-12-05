@@ -50,7 +50,7 @@ Please put all the fields that you have created in the layouts for both of the n
 
 This concludes how to build the tables and layouts for your new form, please continue to
 
-[Linking a new form to the Dashboard](https://github.com/FilemakerCOM/Incoming-Applications/wiki/Building-a-new-form/)
+[Linking a new form to the Dashboard](https://github.com/FilemakerCOM/Incoming-Applications/wiki/Linking-the-Dashboard)
 
 
 
