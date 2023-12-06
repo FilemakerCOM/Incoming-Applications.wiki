@@ -27,7 +27,7 @@ At this point you should have a table that looks something like this:
 
 ![image](https://github.com/FilemakerCOM/Incoming-Applications/assets/96560330/65364a3d-3e6b-4f84-a692-59ee9f2cbe64)
 
-Lets create the Out table's fields now, copy and paste the ApplicationID from one of the other Out tables. The Out tables are unique, the purpose that they serve is to store the data that will end up in the Permits DB. But, the key difference is we only make fields in the Out table that are only for that form. For example, on the Fireplace Application we have quite a lot of fields, but all of them except one will be used in other Forms. So we only have one new field in the Out table for fireplace.
+Lets create the Out table's fields now, copy and paste the ApplicationID from one of the other Out tables. The Out tables are unique, the purpose that they serve is to store the data that will end up in the Permits DB. But, the key difference is we only make fields in the Out table that are only for that form. For example, on the Fireplace Application we have quite a lot of fields, but all of them except one will be used in other Forms. So we only have one new field in the Out table for fireplace, make sure to name the corresponding fields the same way, if you have a field in App called 'New Gasline' and it is unique to the form, ensure that the name of it in the Out table is also 'New Gasline'.
 
 ![image](https://github.com/FilemakerCOM/Incoming-Applications/assets/96560330/86d1fbe3-ab55-4e88-9fff-38c0d9110fbe)
 see that your ApplicationID field is the exact same as this one.
