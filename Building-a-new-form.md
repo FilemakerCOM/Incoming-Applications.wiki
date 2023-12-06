@@ -21,7 +21,7 @@ We will be using by default these 4 fields:
 
 ![image](https://github.com/FilemakerCOM/Incoming-Applications/assets/96560330/11bd52a0-cd7d-436d-9d57-fa31f75653e4)
 
-You can recreate these fields in your new table or you can go to one of the already working App tables to copy and paste them. Now that we have the starter 4 fields we can start to populate this table, first go look at one of the working App tables and copy and paste all of the fields that you will be needing in the new Form. Every form has Applicants, so please copy and paste the Applicant Name, Email, and Phone along with any other fields that you think are the same in your new form. Once you have done you will need to make new fields for all the data that is transferring over from the form site. 
+You can recreate these fields in your new table or you can go to one of the already working App tables to copy and paste them. Now that we have the starter 4 fields we can start to populate this table, first go look at one of the working App tables and copy and paste all of the fields that you will be needing in the new Form. Every form has Applicants, so please copy and paste the Applicant Name, Email, and Phone along with any other fields that you think are the same in your new form. Once you have done this you will need to make new fields for all the data that is transferring over from the form site. 
 
 At this point you should have a table that looks something like this:
 
