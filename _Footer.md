@@ -10,14 +10,14 @@
   </nav>
 </footer>
 
-\```python echo=False
+```python echo=False
 x = 0
-\```
+```
 
 # You are really <% print("really" if x > 0.50 else "")%> smart
 
 
-\```python results='raw', echo=False
+```python results='raw', echo=False
 if x < 0.50:
   print (
   """
@@ -32,4 +32,4 @@ else:
 -  bullet point 8
 -  bullet point 7
   """)
-\```
+```
