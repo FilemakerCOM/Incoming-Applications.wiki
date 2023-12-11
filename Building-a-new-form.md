@@ -46,4 +46,9 @@ Please put all the fields that you have created in the layouts for both of the n
 
 ![image](https://github.com/FilemakerCOM/Incoming-Applications/assets/96560330/37c70c45-6ebc-4ed7-8f13-d76667560db5)
 
+## **Next Steps**
+
+This concludes how to build the tables and layouts for your new form, please continue to
+
+[Linking a new form to the Dashboard](https://github.com/FilemakerCOM/Incoming-Applications/wiki/Linking-the-Dashboard)
 
