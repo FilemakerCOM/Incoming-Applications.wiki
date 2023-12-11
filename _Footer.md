@@ -1,7 +1,7 @@
 <footer>
   <nav id="wiki-index">
     <ul>
-      <li><b><a href="/Home">General</a></b></li>
+      <li><b><a href="/FilemakerCOM/Incoming-Applications/wiki">Home</a></b></li>
       <li><a href="#tables">Tables</a></li>
       <li><a href="#fields">Fields</a></li>
       <li><a href="#layouts">Layouts</a></li>
