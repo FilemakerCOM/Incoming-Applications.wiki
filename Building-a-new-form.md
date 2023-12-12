@@ -46,3 +46,7 @@ Please put all the fields that you have created in the layouts for both of the n
 
 ![image](https://github.com/FilemakerCOM/Incoming-Applications/assets/96560330/37c70c45-6ebc-4ed7-8f13-d76667560db5)
 
+## **Next Steps**
+
+Proceed to the Linking a new form page.
+
