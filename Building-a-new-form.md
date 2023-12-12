@@ -48,5 +48,5 @@ Please put all the fields that you have created in the layouts for both of the n
 
 ## **Next Steps**
 
-Proceed to the Linking a new form page.
+Proceed to the Linking the Dashboard page.
 
