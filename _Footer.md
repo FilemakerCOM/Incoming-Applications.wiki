@@ -1,4 +1,5 @@
 <footer>
+  <b>INDEX</b>
   <nav id="wiki-index">
     <ul>
       <li><a href="/FilemakerCOM/Incoming-Applications/wiki">Home</a></b></li>
